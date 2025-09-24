@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News App</title>
+</head>
+<body>
+  <h2>Latest News</h2>
+
+  <label for="category">Choose category: </label>
+  <select id="category">
+    <option value="national">National</option>
+    <option value="business">Business</option>
+    <option value="sports">Sports</option>
+    <option value="world">World</option>
+    <option value="politics">Politics</option>
+    <option value="technology">Technology</option>
+    <option value="startup">Startup</option>
+    <option value="entertainment">Entertainment</option>
+    <option value="science">Science</option>
+    <option value="automobile">Automobile</option>
+  </select>
+
+  <input type="submit" id="searchBtn" value="Get News" />
+  
+  <div id="newsContainer" style="margin-top:20px;"></div>
+
+  <script src="news.js"></script>
+</body>
+</html>
